@@ -109,7 +109,7 @@ The datasets include:
 ## 📸 Dashboard Preview
 
 
-> <img width="1142" height="647" alt="image" src="https://github.com/user-attachments/assets/f4063853-2e04-4744-80b2-d0b1fb6f1530" />
+https://app.powerbi.com/view?r=eyJrIjoiNWY1MWU5Y2YtZGY1Yy00MzZjLWI2YzMtM2Q4MzNmZWFlOTAxIiwidCI6IjI0YjllOTQwLTMzMzktNDFmOS1hNjU1LTk5MTVmYTY0ODc3YyJ9
 
 
 
